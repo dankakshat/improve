@@ -1,0 +1,28 @@
+{
+  "name": "improve-skill",
+  "version": "0.1.0",
+  "description": "An agent skill that audits any codebase and writes self-contained implementation plans for cheaper executor agents.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dankakshat/improve.git"
+  },
+  "bin": {
+    "improve-plans": "./skills/improve/scripts/plans.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate:examples": "node ./skills/improve/scripts/plans.mjs validate ./skills/improve/examples"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "codebase-audit",
+    "implementation-plans",
+    "antigravity"
+  ]
+}
